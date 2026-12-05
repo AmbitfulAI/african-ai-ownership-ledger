@@ -5,6 +5,8 @@ African data, languages and talent increasingly feed AI systems whose compute, m
 **Live dashboard:** `index.html` (served with GitHub Pages)
 **Data:** [`data/ledger.csv`](data/ledger.csv) and [`data/ledger.json`](data/ledger.json)
 **Method:** [`METHOD.md`](METHOD.md)
+**Data dictionary and metadata:** [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md)
+**Privacy:** [`PRIVACY.md`](PRIVACY.md) | **Contributing:** [`CONTRIBUTING.md`](CONTRIBUTING.md) | **Code of conduct:** [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)
 
 ## Version 0.1 (4 December 2026): first findings from 17 cases
 
