@@ -11,7 +11,7 @@ Thank you for helping keep the ledger accurate.
 
 - Public sources only. Do not add personal data about private individuals (see `PRIVACY.md`).
 - Record "Not disclosed" rather than guessing.
-- No illegal, defamatory, hateful, sexually explicit or violent content, and no copyrighted text beyond short factual references.
+- No illegal, defamatory, hateful, sexually explicit or violent content, no child sexual abuse material (which is reported to GitHub and the authorities), and no copyrighted text beyond short factual references.
 
 ## Review and moderation
 
